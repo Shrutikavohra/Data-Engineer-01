@@ -1,0 +1,23 @@
+# --- Core Data Engineering Libraries ---
+pandas==2.2.3
+numpy==1.26.4
+
+# --- Database / SQL Tools ---
+sqlalchemy==2.0.23
+duckdb==0.10.3         # or replace with sqlite3 (built-in) / postgres connector if preferred
+psycopg2-binary==2.9.9 # optional, for PostgreSQL connectivity
+
+# --- Data Validation / Testing ---
+pytest==8.0.0
+great_expectations==1.2.0
+
+# --- API and JSON Handling ---
+requests==2.31.0
+
+# --- Optional: Workflow and Scheduling ---
+apache-airflow==2.9.1   # optional, for orchestration design
+prefect==3.0.0          # alternative to Airflow
+
+# --- Visualization / Debugging ---
+matplotlib==3.8.2
+seaborn==0.13.2
